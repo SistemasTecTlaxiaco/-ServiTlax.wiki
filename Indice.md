@@ -9,7 +9,7 @@
  # [4 Objetivo del Sistema](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Objetivo-del-Sistema)
  # 5 Catálogo de requisitos del sistema
  # 5.1 Requisitos de almacenamiento de información
- # 5.2 Requisitos funcionales
+ # [5.2 Requisitos funcionales](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/5.-2-Requisitos-funcionales)
  # 5.2.1 Diagramas de casos de uso
  # 5.2.2 Definición de actores
  # 5.2.3 Casos de uso del sistema
