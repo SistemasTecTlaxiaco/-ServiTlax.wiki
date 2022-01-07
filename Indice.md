@@ -7,7 +7,7 @@
  # [2 Participantes en el proyecto](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Participantes-en-el-Proyecto)
  # 3 Descripción del sistema actual [opcional]
  # [4 Objetivo del Sistema](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Objetivo-del-Sistema)
- # 5 Catálogo de requisitos del sistema
+ # [5 Catalogo de requisitos del Sistema](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Catalogo-de-requisitos-del-Sistema)
  # 5.1 Requisitos de almacenamiento de información
  # [5.2 Requisitos funcionales](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/5.-2-Requisitos-funcionales)
  # 5.2.1 Diagramas de casos de uso
