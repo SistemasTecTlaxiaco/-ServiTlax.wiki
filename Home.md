@@ -1,5 +1,7 @@
 Welcome to the -ServiTlax wiki!
-### Objetivo del sistema
+## Objetivo del Sistema
 ***
 
-### Gestionar la información de las cuentas de los usuarios y contratar servicios de manera segura y eficaz
+> * ### Gestionar la información de las cuentas de los usuarios y contratar servicios de manera segura y eficaz
+
+***
