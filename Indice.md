@@ -8,12 +8,10 @@
  # 3 Descripción del sistema actual [opcional]
  # [4 Objetivo del Sistema](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Objetivo-del-Sistema)
  # [5 Catalogo de requisitos del Sistema](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Catalogo-de-requisitos-del-Sistema)
- # 5.1 Requisitos de almacenamiento de información
+ # [5.1 Requisitos de almacenamiento de informacion](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/5.1-Requisitos-de-almacenamiento-de-informaci%C3%B3n)
  # [5.2 Requisitos funcionales](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/5.-2-Requisitos-funcionales)
  # 5.2.1 Diagramas de casos de uso
  # 5.2.2 Definición de actores
  # 5.2.3 Casos de uso del sistema
  # [5.3 Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/5.3-Requisitos-no-funcionales) 
  # 6 Matriz de rastreabilidad objetivos/requisitos
- # 7 Conflictos pendientes de resolución
- # 8 Glosario de términos
