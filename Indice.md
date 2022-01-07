@@ -1,8 +1,9 @@
+ # [HOME](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki)
  # [Portada](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Portada)
- # Lista de cambios
+ # [Lista de Cambios](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Lista-de-Cambios)
  # [Índice ](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Indice)
- # Lista de figuras
- # Lista de tablas
+ # [Lista de Figuras](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Lista-de-Figuras)
+ # [Lista de Tablas](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Lista-de-Tablas)
  # [1 Introduccion](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/1-Introduccion)
  # [2 Participantes en el proyecto](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Participantes-en-el-Proyecto)
  # [3 Descripcion del Sistema actual](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/3-Descripcion-del-sistema-actual)
