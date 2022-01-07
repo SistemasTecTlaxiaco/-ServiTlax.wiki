@@ -1,0 +1,19 @@
+ # Portada
+ # Lista de cambios
+ # Índice
+ # Lista de figuras
+ # Lista de tablas
+ # 1 Introducción
+ # 2 Participantes en el proyecto
+ # 3 Descripción del sistema actual [opcional]
+ # 4 Objetivos del sistema
+ # 5 Catálogo de requisitos del sistema
+ # 5.1 Requisitos de almacenamiento de información
+ # 5.2 Requisitos funcionales
+ # 5.2.1 Diagramas de casos de uso
+ # 5.2.2 Definición de actores
+ # 5.2.3 Casos de uso del sistema
+ # 5.3 Requisitos no funcionales
+ # 6 Matriz de rastreabilidad objetivos/requisitos
+ # 7 Conflictos pendientes de resolución
+ # 8 Glosario de términos
