@@ -1,6 +1,4 @@
-
 ***
-
 # BIENVENIDOS A SERVITLAX
 
 ### Esta es la wiki de ServiTlax
