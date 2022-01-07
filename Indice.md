@@ -4,7 +4,7 @@
  # Lista de figuras
  # Lista de tablas
  # 1 Introducción
- # 2 Participantes en el proyecto
+ # [2 Participantes en el proyecto](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Participantes-en-el-Proyecto)
  # 3 Descripción del sistema actual [opcional]
  # 4 Objetivos del sistema
  # 5 Catálogo de requisitos del sistema
