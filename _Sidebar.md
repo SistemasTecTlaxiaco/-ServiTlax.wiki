@@ -16,6 +16,3 @@
 # [5.2.3 Casos de usos del Sistema](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/5.2.3-Casos-de-uso-del-Sistema)
 # [5.3 Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/5.3-Requisitos-no-funcionales)
 # [6 Matriz de rastreabilidad objetivos/requisitos](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/6-Matriz-de-rastreabilidad-objetivos-requisitos)
-
-
-## registrar datos del trabajador
