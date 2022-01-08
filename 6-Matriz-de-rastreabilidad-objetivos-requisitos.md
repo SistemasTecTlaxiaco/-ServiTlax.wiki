@@ -1,4 +1,0 @@
-
-***
-
-# Matriz de rastreabilidad objetivos/requisitos
