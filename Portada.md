@@ -1,5 +1,6 @@
 ***
-
+![logo Tec de tlaxiaco](https://github.com/SistemasTecTlaxiaco/-ServiTlax/blob/2a2ab9b466cd7208826b2d5e4bdacaf48bfe1269/images%20(1).jpeg)
+![logo TecNM](https://github.com/SistemasTecTlaxiaco/-ServiTlax/blob/2a2ab9b466cd7208826b2d5e4bdacaf48bfe1269/images%20(2).jpeg)
  # TECNOLOGICO NACIONAL DE MEXICO 
  ##   INSTITUTO TECNOLOGICO DE TLAXIACO
 
